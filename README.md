@@ -1,2 +1,7 @@
-# demo-carlos-musella
-Demo web para Carlos Musella — diseñada por eterlab.
+# Carlos Musella
+
+Sitio web demo diseñado por [eterlab.](https://eterlab.co)
+
+## Editar
+
+Modificá `index.html` para personalizar el sitio.
